@@ -1,0 +1,20 @@
+llm:
+  provider: "mimo"               # ollama | mimo | deepseek | openai | claude | custom
+  model: "mimo-v2.5-pro"         # 模型名称
+  base_url: "https://token-plan-cn.xiaomimimo.com/v1"
+  api_key: "tp-cuixkrjv6maa958yuic98entv75pu19rgz8uutmt3ey1op43"
+  temperature: 0.3
+  max_tokens: 16384
+
+ocr:
+  engine: "paddleocr"          # paddleocr | rapidocr
+  lang: "ch"
+  use_gpu: false
+
+database:
+  path: "data/errors.db"
+
+app:
+  upload_dir: "data/uploads"
+  max_image_size: 10           # MB
+  default_variant_count: 3

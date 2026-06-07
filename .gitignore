@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Data
+data/errors.db
+data/errors.db-shm
+data/errors.db-wal
+data/uploads/
+
+# Build artifacts
+.buildozer/
+*.apk
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
